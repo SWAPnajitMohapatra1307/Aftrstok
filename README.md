@@ -65,6 +65,8 @@ Commercial kitchens pay hauling fees to discard citrus peel, spent coffee ground
 
 ### P0 — Shipped Core
 
+<img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM (1).jpegg" alt="Aftrstok Kitchen dashboard" width="420"><br>
+
 | ID | Feature | What it does | The hard part |
 |---|---|---|---|
 | **F1** | **Bin Digital Twin** | Models each smart bin across 7 states with strict invariants | Single `transition()` function + `version` guard + DB `CHECK` constraints prevent illegal moves |
@@ -79,6 +81,8 @@ Commercial kitchens pay hauling fees to discard citrus peel, spent coffee ground
 | **F10** | **One-Click Demo Reset** | Restores 12 kitchens, 3 buyers, and 16 bins in `< 1 s` | Acquires `pg_advisory_xact_lock` so resets serialize cleanly behind in-flight writes |
 
 ### P1 — Differentiators
+
+<img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM.jpeg" alt="Aftrstok Kitchen dashboard" width="420"><br>
 
 | ID | Feature | What it does | The hard part |
 |---|---|---|---|
