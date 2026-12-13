@@ -65,7 +65,7 @@ Commercial kitchens pay hauling fees to discard citrus peel, spent coffee ground
 
 ### P0 — Shipped Core
 
-<img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM (1).jpegg" alt="Aftrstok Kitchen stuff" width="420"><br>
+<img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM (1).jpeg" alt="Aftrstok Kitchen stuff" width="420"><br>
 
 | ID | Feature | What it does | The hard part |
 |---|---|---|---|
